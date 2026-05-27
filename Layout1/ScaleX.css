@@ -1,0 +1,178 @@
+* {
+ margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+ font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+html,
+body {
+ height: 100%;
+ width: 100%;
+ background-color: #070505;
+}
+
+nav {
+    height: 100px;
+    width:100%;
+    background-color: #070505;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 0 20px;
+}
+
+#logo {
+    font-size: 24px;
+    color: rgb(245, 229, 229);
+    font-weight: bold;
+}
+
+#nav-links {
+    font-size: 18px;
+    color: rgb(245, 229, 229);
+    display: flex; 
+    gap: 30px;
+}
+
+#start{
+    height: 45px;
+    width: 120px;
+    font-weight: bold;
+    color: rgb(245, 229, 229);
+    background-color: rgba(19, 19, 19);
+    border: none;
+    border-radius: 8px;
+}
+
+.hero {
+    height: 200px;
+    width: 100%;
+    color: rgb(245, 229, 229);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 100px;
+    font-weight: bold;
+}
+
+.filters {
+    height: 100px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+#filter-All{
+    height: 42px;
+    width: 60px;
+    font-weight: bold; 
+    color: rgb(247, 238, 238);
+    background-color: rgb(223, 91, 3);
+    border: none;
+    border-radius: 20px;
+}
+
+#filter-Tech{
+    height: 42px;
+    width: 70px;
+    font-weight: bold; 
+    color: rgb(247, 238, 238);
+    background-color: rgba(19, 19, 19);
+    border: none;
+    border-radius: 20px;
+}
+
+#filter-SaaS{
+    height: 42px;
+    width: 70px;
+    font-weight: bold; 
+    color: rgb(247, 238, 238);
+    background-color: rgba(19, 19, 19);
+    border: none;
+    border-radius: 20px;
+}
+
+#filter-Marketing{
+    height: 42px;
+    width: 100px;
+    font-weight: bold; 
+    color: rgb(247, 238, 238);
+    background-color: rgba(19, 19, 19);
+    border: none;
+    border-radius: 20px;
+}
+
+.blog-posts{
+    height: 450px;
+    width: 100%;
+    background-color: #070505;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    height: 400px;
+    width: 280px;
+    background-color: rgba(19, 19, 19);
+    border-radius: 20px;
+    position: relative;
+}
+
+#img {
+    height: 200px;
+    width: 100%;   
+    border-radius: 20px;
+}
+
+.tag {
+    height: 30px;
+    width: 90px;
+    font-size: medium;
+    align-content: center;
+    padding-left: 10px;
+    border-radius: 20px;
+    color: rgb(250, 132, 53);
+    background-color: rgb(139, 71, 25);
+    margin-top: 10px;
+}
+
+#tag1 {
+    height: 30px; 
+    width: 50px;
+    position: absolute;
+    right: 200px;
+}
+
+#tag2 {
+    height: 30px; 
+    width: 50px;
+    position: absolute;
+    right: 200px;
+}
+
+#tag3 {
+    height: 30px; 
+    width: 90px;
+    position: absolute;
+    right: 170px;
+}
+
+h2 {
+    color: #ffffff;
+    font-size: medium;
+    position: absolute;
+    top: 260px;
+    left: 20px;
+}
+
+p {
+    color: #6d6a6a;
+    font-size: small;
+    position: absolute;
+    top: 320px;
+    left: 20px;
+}

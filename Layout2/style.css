@@ -1,0 +1,123 @@
+* {
+ margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+ font-family: 'helvetica neue';
+}
+html,
+body {
+ height: 100%;
+ width: 100%;
+ background-color: rgb(19, 3, 3);
+ color: #e97c01;
+ /* overflow: hidden; */
+}
+
+.hero-section {
+    font-size: 20px;
+   display:flex;
+   flex-direction:column;
+   align-items:center;
+   padding-top:30px;
+}
+
+.cards-section {
+    height: 400px;
+    width: 100%;
+    background-color: rgb(19, 3, 3);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.card {
+    height: 350px;
+    width: 300px;
+    background-color: rgb(5, 3, 3);
+    border: 0.5px solid #e97c01;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+
+.special-dish-section {
+    height: 275px;
+    width: 100%;
+    margin-top: 10px;
+    background-color: rgb(19, 3, 3);
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+    left: 1%;
+    border: 1px solid #e97c01;
+
+}    
+
+
+#img {
+    height: 200px;
+    width: 100%;   
+    border-radius: 20px;
+}
+
+#img-dish {
+    height: 225px;
+    width: 400px;   
+    border-radius: 20px;
+    position: absolute;
+    top: 10%;
+    left:1%;
+}
+
+#explore-btn {
+    padding: 10px 20px;
+    background-color: #000000;
+    color: rgb(221, 126, 36);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+p{
+    color: rgb(131, 127, 127);
+}
+
+h2 {
+    margin-top: 5px;
+    color: rgb(221, 212, 212)
+}
+
+h1 {
+    color: #ddd4d4;
+}
+
+footer {
+    height: 40px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 200px;
+    color: rgb(131, 127, 127);
+    
+}
+
+.icons {
+    height: 20px;
+    width: 150px;
+    display: flex;
+    gap: 10px;
+    color: rgb(221, 126, 36);
+}
+
+#hero-line {
+    color:rgb(221, 126, 36);
+}

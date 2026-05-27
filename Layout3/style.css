@@ -1,0 +1,107 @@
+* {
+ margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+ font-family: 'helvetica neue';
+}
+html,
+body {
+ height: 100%;
+ width: 100%;
+}
+
+.page{
+    display:flex;
+    position:relative;
+    min-height:100vh;
+}
+
+.left {
+    width: 50%;
+    position: relative;
+}
+
+.right {
+    width: 50%;
+    background-color: rgb(218, 72, 72);
+    color: rgb(255, 255, 255);
+}
+
+.center-image{
+    position:absolute;
+    left:50%;
+    top:50%;
+    transform:translate(-50%,-50%);
+}
+
+nav {
+    display: flex;
+    gap: 200px; 
+    padding: 30px;
+}
+
+#search {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #f0f0f0;
+}
+
+.classification {
+    font-size: 45px;
+    display: flex;
+    justify-content: flex-start;
+    gap: 20px;
+    padding: 30px;
+    transform: rotate(270deg);
+    position: absolute;
+    left: 0;
+    top: 50%;
+}
+
+.details {
+    font-size: medium;
+    padding: 30px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    position: absolute;
+    left: 45%;
+    top: 20%;
+    gap: 10px;
+}
+
+#nav-right {
+    height: auto;
+    width: 830px;
+    display: flex;
+    padding-top: 30px;
+    justify-content: space-around;
+    gap: 60px;
+    position: relative;
+}
+
+
+.insect-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    position: absolute;
+    left: 65%;
+    top: 30%;
+}
+
+h1{
+    font-size: 50px;
+}
+
+#add-btn {
+    padding: 10px 20px;
+    background-color: rgb(211, 172, 115);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
